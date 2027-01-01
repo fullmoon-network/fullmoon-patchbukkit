@@ -1,0 +1,7 @@
+/rust/target/
+/rust/resources/jassets/*.jar
+/java/patchbukkit/build/
+/java/patchbukkit/.gradle/
+*.so
+*.jar
+.DS_Store
